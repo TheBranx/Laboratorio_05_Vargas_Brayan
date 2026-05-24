@@ -12,7 +12,7 @@ class ENEMIGOHERENCIA_API AEnemigoPadre : public AActor
 public:
     AEnemigoPadre();
 
-protected: // <-- REGLA DE ORO: Encapsulamiento activado
+protected:
     UPROPERTY(VisibleAnywhere, Category = "Componentes")
     class UStaticMeshComponent* MallaVisual;
 

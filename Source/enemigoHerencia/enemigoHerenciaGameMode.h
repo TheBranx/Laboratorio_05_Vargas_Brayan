@@ -20,15 +20,10 @@ protected:
 public:
 	virtual void Tick(float DeltaTime) override;
 
-	// ==========================================
-	// REQUISITO: Contenedores (TArray)
-	// ==========================================
+	UPROPERTY()
+	class AFacade* FachadaJuego;
 
-	// Contenedor para las naves enemigas
-	UPROPERTY(VisibleAnywhere, Category = "Contenedores")
 	TArray<AActor*> ContenedorActores;
 
-	// Contenedor exclusivo para los muros del laberinto
-	UPROPERTY(VisibleAnywhere, Category = "Contenedores")
 	TArray<class AMuroPadre*> ContenedorMuros;
 };

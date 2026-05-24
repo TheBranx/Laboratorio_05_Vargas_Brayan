@@ -7,7 +7,7 @@ AEnemigoPadre::AEnemigoPadre()
     MallaVisual = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("MallaVisual"));
     RootComponent = MallaVisual;
 
-    // --- NUEVO: HACER QUE LA NAVE ATRAVIESE LOS MUROS ---
+    // HACER QUE LA NAVE ATRAVIESE LOS MUROS ---
     MallaVisual->SetCollisionProfileName(TEXT("OverlapAll"));
 
     VelocidadMovimiento = 100.0f;

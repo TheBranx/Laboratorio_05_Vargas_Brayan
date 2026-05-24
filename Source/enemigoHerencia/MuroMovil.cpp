@@ -30,7 +30,7 @@ void AMuroMovil::Actuar(float DeltaTime)
         bActivo = false; // Se apaga
         TiempoAcumulado = 0.0f; // Reinicia el cronómetro
         SetActorLocation(PosicionBase); // Lo forzamos a quedar exactamente en su posición original
-        return; // Salimos de la función
+        return; 
     }
 
     FVector NuevaPosicion = PosicionBase;

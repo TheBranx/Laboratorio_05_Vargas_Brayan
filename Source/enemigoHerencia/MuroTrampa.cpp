@@ -43,7 +43,6 @@ void AMuroTrampa::Actuar(float DeltaTime)
             // REQUISITO: Verificamos matemáticamente en el contenedor si ya existe un muro ahí
             for (AMuroPadre* MuroExistente : ModoJuego->ContenedorMuros)
             {
-                // CORRECCIÓN: "MuroExistente" bien escrito
                 if (MuroExistente && FVector::Dist(MuroExistente->GetActorLocation(), PosDestino) < 50.0f)
                 {
                     bEspacioOcupado = true;

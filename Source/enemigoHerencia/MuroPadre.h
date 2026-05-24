@@ -19,7 +19,7 @@ protected:
 
     FVector PosicionBase;
     float TiempoAcumulado;
-    bool bActivo; // Solo se mueve si interactúas con él
+    bool bActivo;
 
     virtual void BeginPlay() override;
 
